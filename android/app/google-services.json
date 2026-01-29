@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "934757222263",
+    "project_id": "yatracall",
+    "storage_bucket": "yatracall.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934757222263:android:4883343320824500128372",
+        "android_client_info": {
+          "package_name": "com.example.functions_management"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934757222263-5dmtmilta0hfv5s18m6uit46g6jelqnk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.functions_management",
+            "certificate_hash": "5944bf964a5bbc18d7998990f8463a913c10f131"
+          }
+        },
+        {
+          "client_id": "934757222263-klnqco656rospenjgp0kh34m3jgrubb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk1-gNePASS0n099LVQwk_OqYsP_FeHpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934757222263-klnqco656rospenjgp0kh34m3jgrubb0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "934757222263-1uf46mnn80i87qmuc0gcrbco3bu1e8oh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.functionsManagement"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
